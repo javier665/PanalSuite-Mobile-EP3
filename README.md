@@ -93,3 +93,24 @@ El proyecto incluye configuración para generar APK release. Para crear una firm
 Luego configurar la firma release en Gradle y ejecutar `./gradlew assembleRelease`.
 
 > La defensa exige explicar y demostrar en vivo la modificación de una funcionalidad, por lo que se recomienda practicar el cambio de un endpoint o validación antes de la presentación.
+## 10. Archivos de entrega
+
+- [Código fuente de la aplicación](./desarrollo-de-aplicaciones/app/)
+- [Microservicios Spring Boot](./desarrollo-de-aplicaciones/backend/)
+- [Descargar APK firmado](./app-release.apk)
+- [Documento de evidencias](./Evidencias/PanalSuite_Evidencias_AplicacionesMoviles.docx)
+- [Pruebas unitarias](./desarrollo-de-aplicaciones/app/src/test/)
+- [Documentación técnica](./desarrollo-de-aplicaciones/docs/)
+
+## 11. Resultados de pruebas
+
+- Pruebas unitarias ejecutadas: 47.
+- Pruebas exitosas: 47.
+- Fallos: 0.
+- Tasa de éxito: 100%.
+- Cobertura global de instrucciones: 15%.
+- Cobertura de dominio: 100%.
+- Cobertura de modelos: 98%.
+- Cobertura de datos: 67%.
+
+La cobertura global todavía no alcanza el 80% solicitado. Las pruebas instrumentadas de interfaz no se completaron correctamente.
