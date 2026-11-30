@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.PanalSuite" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF8EC</item>
+    </style>
+</resources>
+

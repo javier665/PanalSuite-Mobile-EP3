@@ -1,0 +1,22 @@
+# Checklist de máxima cobertura
+
+- [x] Kotlin + Jetpack Compose
+- [x] Material 3
+- [x] Formularios validados
+- [x] Navegación
+- [x] ViewModel / MVVM
+- [x] DataStore
+- [x] Recursos nativos: iconos, Snackbar, selector de rol
+- [x] Animaciones/feedback visual de Material 3
+- [x] Microservicio solicitudes
+- [x] Microservicio usuarios
+- [x] Base H2 por servicio
+- [x] CRUD solicitudes
+- [x] Retrofit
+- [x] API externa Open-Meteo
+- [x] Pruebas JUnit
+- [x] README
+- [x] Diagramas de flujo y arquitectura
+- [x] Guion de defensa
+- [ ] Commits reales de ambos integrantes: deben hacerse en GitHub por ustedes
+- [ ] APK release firmado: generar en Android Studio/Gradle en el entorno del estudiante

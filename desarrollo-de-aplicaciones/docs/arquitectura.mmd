@@ -1,0 +1,11 @@
+flowchart LR
+U[Usuario] --> A[App Android Kotlin/Compose]
+A --> VM[ViewModel MVVM]
+VM --> R[Repository]
+R --> D[DataStore]
+R --> S[Retrofit]
+S --> MS1[Solicitudes Spring Boot]
+S --> MS2[Usuarios Spring Boot]
+MS1 --> DB1[(H2)]
+MS2 --> DB2[(H2)]
+A --> EXT[Open-Meteo API]

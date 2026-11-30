@@ -1,0 +1,11 @@
+flowchart TD
+A[Usuario crea solicitud] --> B[Formulario]
+B --> C{Validación}
+C -->|No| D[Mostrar errores]
+C -->|Sí| E[POST Retrofit]
+E --> F[Microservicio]
+F --> G[(H2)]
+G --> H[JSON]
+H --> I[ViewModel]
+I --> J[UI]
+I --> K[DataStore]
